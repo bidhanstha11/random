@@ -1,0 +1,11 @@
+{
+    "name": "Honeytoon",
+    "id": "com.yourname.honeytoon",
+    "author": "Your Name",
+    "description": "Read comics from Honeytoon.com",
+    "version": "1.0",
+    "icon": "icon.png",
+    "content": ["https://honeytoon.com/*"],
+    "source": "source.js"
+  }
+  
